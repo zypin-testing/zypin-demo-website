@@ -22,7 +22,8 @@
   "devDependencies": {},
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR-USERNAME/zypin-demo-website.git"
-  }
+    "url": "https://github.com/zypin-testing/zypin-demo-website.git"
+  },
+  "homepage": "https://zypin-testing.github.io/zypin-demo-website/"
 }
 

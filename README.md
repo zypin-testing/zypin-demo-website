@@ -2,14 +2,14 @@
 
 Static website for stable, offline web automation testing.
 
+🌐 **Live Demo**: https://zypin-testing.github.io/zypin-demo-website/
+
 ## 🚀 Quick Start
 
-### GitHub Pages (Recommended)
-1. Push to GitHub
-2. Enable Pages: Settings → Pages → Source: `main` / `root`
-3. Use: `https://YOUR-USERNAME.github.io/zypin-demo-website/`
+### GitHub Pages (Deployed)
+Already live at: `https://zypin-testing.github.io/zypin-demo-website/`
 
-### Local
+### Local Development
 ```bash
 python3 -m http.server 8080
 # or
@@ -18,11 +18,11 @@ npm run serve
 
 ## 🧪 Update Your Tests
 
-Replace live URLs with this demo site:
+Use the live demo site in your tests:
 
 ```javascript
 // Cucumber, Playwright, Selenium
-const BASE_URL = 'https://YOUR-USERNAME.github.io/zypin-demo-website/';
+const BASE_URL = 'https://zypin-testing.github.io/zypin-demo-website/';
 ```
 
 ## ✨ What's Included
