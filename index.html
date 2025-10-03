@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zypin Testing Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">Zypin Testing Demo</h1>
+                <span class="version-badge" id="versionBadge">v1.0.0</span>
+            </div>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#docs" class="docs-link">Docs</a></li>
+                    <li><a href="#installation">Get started</a></li>
+                    <li><a href="#examples">Examples</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Welcome to Zypin Testing Demo</h1>
+            <p class="subtitle">A comprehensive static page for testing web automation frameworks</p>
+            <div class="timestamp" id="currentTime">Current time: <span id="timeDisplay"></span></div>
+        </div>
+    </section>
+
+    <!-- Search Section (for Cucumber & Selenium tests) -->
+    <section id="search-section" class="section">
+        <div class="container">
+            <h2>Search Demo</h2>
+            <p>Test search functionality (mimics Google search behavior)</p>
+            <form id="searchForm" class="search-form">
+                <input 
+                    type="text" 
+                    name="q" 
+                    id="searchInput"
+                    placeholder="Enter search term (try 'webdriver')"
+                    data-testid="search-input"
+                    autocomplete="off"
+                />
+                <button type="submit" data-testid="search-button">Search</button>
+            </form>
+            <div id="searchResults" class="search-results"></div>
+        </div>
+    </section>
+
+    <!-- Documentation Section (for Playwright tests) -->
+    <section id="docs" class="section">
+        <div class="container">
+            <h2>Documentation</h2>
+            <p>Learn how to use the Zypin testing framework</p>
+            <div class="docs-links">
+                <a href="#installation" class="get-started-link" data-testid="get-started-link">Get started</a>
+                <a href="#api" class="link">API Reference</a>
+                <a href="#examples" class="link">Examples</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Installation Section -->
+    <section id="installation" class="section">
+        <div class="container">
+            <h2 data-testid="installation-heading">Installation</h2>
+            <p>Get started with Zypin in just a few minutes</p>
+            <div class="code-block">
+                <pre><code>npm install zypin
+npm init zypin@latest my-project</code></pre>
+            </div>
+            <div class="installation-content">
+                <h3>Quick Start</h3>
+                <ol>
+                    <li>Install Node.js 16 or higher</li>
+                    <li>Run the installation command</li>
+                    <li>Choose your template (Playwright, Selenium, or Cucumber)</li>
+                    <li>Start writing tests!</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Elements Section -->
+    <section id="examples" class="section">
+        <div class="container">
+            <h2>Interactive Elements</h2>
+            <p>Test various interactive components</p>
+            
+            <!-- Buttons -->
+            <div class="element-group">
+                <h3>Buttons & Clicks</h3>
+                <button id="clickButton" class="btn btn-primary" data-testid="click-button">Click Me</button>
+                <button id="doubleClickButton" class="btn btn-secondary" data-testid="double-click-button">Double Click</button>
+                <div id="clickCounter" class="counter">Clicks: <span id="clickCount">0</span></div>
+            </div>
+
+            <!-- Hover Elements -->
+            <div class="element-group">
+                <h3>Hover Effects</h3>
+                <div class="hover-card" data-testid="hover-card">
+                    <h4>Hover over me</h4>
+                    <p class="hover-content">Hidden content appears on hover</p>
+                </div>
+            </div>
+
+            <!-- Form Inputs -->
+            <div class="element-group">
+                <h3>Form Elements</h3>
+                <form id="demoForm" class="demo-form">
+                    <div class="form-group">
+                        <label for="nameInput">Name:</label>
+                        <input type="text" id="nameInput" name="name" data-testid="name-input" placeholder="Enter your name" />
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="emailInput">Email:</label>
+                        <input type="email" id="emailInput" name="email" data-testid="email-input" placeholder="your@email.com" />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Framework:</label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="framework" value="playwright" data-testid="checkbox-playwright" />
+                            Playwright
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="framework" value="selenium" data-testid="checkbox-selenium" />
+                            Selenium
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="framework" value="cucumber" data-testid="checkbox-cucumber" />
+                            Cucumber
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Experience Level:</label>
+                        <label class="radio-label">
+                            <input type="radio" name="level" value="beginner" data-testid="radio-beginner" />
+                            Beginner
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="level" value="intermediate" data-testid="radio-intermediate" />
+                            Intermediate
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="level" value="advanced" data-testid="radio-advanced" />
+                            Advanced
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="countrySelect">Country:</label>
+                        <select id="countrySelect" name="country" data-testid="country-select">
+                            <option value="">Select a country</option>
+                            <option value="us">United States</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="vn">Vietnam</option>
+                            <option value="jp">Japan</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Submit Form</button>
+                </form>
+                <div id="formResult" class="form-result"></div>
+            </div>
+
+            <!-- Dynamic Content -->
+            <div class="element-group">
+                <h3>Dynamic Content</h3>
+                <div class="dynamic-content">
+                    <p class="live-data" id="liveCounter">Live Counter: <span id="counterValue">0</span></p>
+                    <p class="timestamp">Last Updated: <span id="lastUpdated"></span></p>
+                    <button id="toggleDynamic" class="btn btn-secondary" data-testid="toggle-dynamic">Toggle Updates</button>
+                </div>
+            </div>
+
+            <!-- Dropdown Menu -->
+            <div class="element-group">
+                <h3>Dropdown Menu</h3>
+                <div class="dropdown" data-testid="dropdown-menu">
+                    <button id="dropdownButton" class="btn btn-secondary dropdown-toggle">Menu ▼</button>
+                    <div id="dropdownContent" class="dropdown-content">
+                        <a href="#option1" data-testid="menu-option-1">Option 1</a>
+                        <a href="#option2" data-testid="menu-option-2">Option 2</a>
+                        <a href="#option3" data-testid="menu-option-3">Option 3</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authentication Demo -->
+    <section id="auth-section" class="section">
+        <div class="container">
+            <h2>Authentication Demo</h2>
+            <div id="authContent">
+                <div id="loginForm" class="auth-form">
+                    <h3>Login</h3>
+                    <p>Use cookies to simulate authentication</p>
+                    <input type="text" id="username" placeholder="Username" data-testid="username-input" />
+                    <input type="password" id="password" placeholder="Password" data-testid="password-input" />
+                    <button id="loginButton" class="btn btn-primary" data-testid="login-button">Login</button>
+                </div>
+                <div id="dashboard" class="dashboard" style="display: none;">
+                    <h3>Dashboard</h3>
+                    <p>Welcome! You are logged in.</p>
+                    <div class="dashboard-content">
+                        <div class="stat-card">
+                            <h4>Tests Run</h4>
+                            <p class="stat-number">1,234</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Success Rate</h4>
+                            <p class="stat-number">98.5%</p>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Active Projects</h4>
+                            <p class="stat-number">12</p>
+                        </div>
+                    </div>
+                    <button id="logoutButton" class="btn btn-secondary" data-testid="logout-button">Logout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scrolling Section -->
+    <section id="scrolling" class="section long-section">
+        <div class="container">
+            <h2>Scrolling Test Section</h2>
+            <p>This section is intentionally long to test scrolling behavior</p>
+            <div class="scroll-content">
+                <div class="scroll-item">Section 1 - Lorem ipsum dolor sit amet</div>
+                <div class="scroll-item">Section 2 - Consectetur adipiscing elit</div>
+                <div class="scroll-item">Section 3 - Sed do eiusmod tempor</div>
+                <div class="scroll-item">Section 4 - Incididunt ut labore</div>
+                <div class="scroll-item">Section 5 - Et dolore magna aliqua</div>
+                <div class="scroll-item">Section 6 - Ut enim ad minim veniam</div>
+                <div class="scroll-item">Section 7 - Quis nostrud exercitation</div>
+                <div class="scroll-item">Section 8 - Ullamco laboris nisi</div>
+                <div id="scrollTarget" class="scroll-target" data-testid="scroll-target">
+                    <h3>Scroll Target Element</h3>
+                    <p>Tests can scroll to this specific element</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Section -->
+    <section id="images" class="section">
+        <div class="container">
+            <h2>Images & Media</h2>
+            <p>Test image loading and rendering</p>
+            <div class="image-grid">
+                <div class="image-placeholder" data-testid="image-1">
+                    <svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="300" height="200" fill="#667eea"/>
+                        <text x="50%" y="50%" text-anchor="middle" fill="white" font-size="20">Image 1</text>
+                    </svg>
+                </div>
+                <div class="image-placeholder" data-testid="image-2">
+                    <svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="300" height="200" fill="#764ba2"/>
+                        <text x="50%" y="50%" text-anchor="middle" fill="white" font-size="20">Image 2</text>
+                    </svg>
+                </div>
+                <div class="image-placeholder" data-testid="image-3">
+                    <svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="300" height="200" fill="#f093fb"/>
+                        <text x="50%" y="50%" text-anchor="middle" fill="white" font-size="20">Image 3</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About This Demo</h2>
+            <p>This is a comprehensive static website designed for testing web automation frameworks.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>🎯 Stable Testing</h3>
+                    <p>No external dependencies, works offline</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⚡ Fast</h3>
+                    <p>Instant loading, no network delays</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔧 Comprehensive</h3>
+                    <p>Covers all common test scenarios</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📱 Responsive</h3>
+                    <p>Works on all viewport sizes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" data-testid="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Zypin Testing Demo. MIT License.</p>
+                <div class="footer-links">
+                    <a href="https://github.com/zypin-testing" target="_blank">GitHub</a>
+                    <a href="#docs">Documentation</a>
+                    <a href="#examples">Examples</a>
+                </div>
+            </div>
+            <p class="footer-note">Built for stable, predictable testing</p>
+        </div>
+    </footer>
+
+    <!-- Error Trigger (for JS error testing) -->
+    <button id="triggerError" style="display: none;" data-testid="error-trigger">Trigger Error</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

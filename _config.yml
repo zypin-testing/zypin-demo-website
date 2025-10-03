@@ -1,0 +1,25 @@
+# GitHub Pages Configuration
+
+# Theme (optional, default is good for static HTML)
+# theme: jekyll-theme-minimal
+
+# Title and description (for GitHub Pages metadata)
+title: Zypin Testing Demo Website
+description: A comprehensive static website for testing web automation frameworks
+
+# Site URL (GitHub will set this automatically)
+# url: https://your-username.github.io
+# baseurl: /zypin-demo-website
+
+# Exclude files from GitHub Pages build
+exclude:
+  - README.md
+  - .gitignore
+  - node_modules/
+  - package.json
+  - package-lock.json
+
+# Include files that start with underscore (if any)
+include:
+  - _config.yml
+

@@ -1,0 +1,28 @@
+{
+  "name": "zypin-demo-website",
+  "version": "1.0.0",
+  "description": "A comprehensive static website for testing web automation frameworks",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "serve": "python3 -m http.server 8080",
+    "serve:node": "npx http-server -p 8080 -c-1",
+    "open": "open index.html || xdg-open index.html || start index.html"
+  },
+  "keywords": [
+    "testing",
+    "automation",
+    "playwright",
+    "selenium",
+    "cucumber",
+    "demo",
+    "static-site"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR-USERNAME/zypin-demo-website.git"
+  }
+}
+
